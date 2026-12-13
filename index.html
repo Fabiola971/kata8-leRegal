@@ -7,15 +7,33 @@
 </head>
 <body>
     <style>
-        *{
-
+        a{
+            cursor: pointer;
+            text-decoration: none;
         }
+        header ul li{padding: 11px;}
+        header ul li:hover{background-color: rgb(255, 255, 255, 0.2);}
 
+        header a,footer{color: white;}
+        
+        header, footer{
+            background-color: rgb(37, 137, 137);
+        }
+        
         header, section, footer{
             border: 2px solid grey;
         }
+        .nav-links{display: flex;justify-content: center;padding-left: 0;}
+        header ul{list-style-type: none;}
+        table{border-collapse: collapse;border: 2px solid rgb(76, 75, 75);}
+        th,td{border: 1px solid rgb(160 160 160);padding: 10px;}
+        tr:hover{border: 3px solid goldenrod;}
+        tbody > tr:nth-of-type(even) {background-color: rgb(37, 137, 137, 0.2);}
         img{width: 100%;}
-        #nous-trouver h2, #nous-trouver figure figcaption{text-align: center;}
+        #regal-cinema{padding: 20px;}
+        #nous-trouver a{color: black;}
+        #nous-trouver h2, #nous-trouver figure figcaption, footer{text-align: center;}
+        #nous-trouver figure figcaption{background-color: rgb(0, 0, 0);color: white;}
 
          
     </style>
@@ -39,24 +57,68 @@
                 <p>Le Régal Cinema vous accueille dans ses deux salles équipées de projecteurs numériques et d’un son 5.1</p>
                 <p>Chaque année, nous proposons plus de 1500 séances et plus de 400 films de tous genres qui explorent la diversité de l’actualité cinématographique.</p>
             </article>
-            <article>
-                <strong>A l'affiche cette semaine</strong>
+            <article class="prog-semaine">
                 <!-- tableau -->
+                 <table>
+                    <caption>Programme de la Semaine</caption>
+                    <thead>
+                        <th scope="col">Film</th>
+                        <th scope="col">Jour</th>
+                        <th scope="col">Horaire</th>
+                        <th scope="col">Salle</th>
+                        <th scope="col">Version</th>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td scope="row">Les Quatre Filles du docteur March</td>
+                            <td>Vendredi</td>
+                            <td>18h00</td>
+                            <td>Grande salle</td>
+                            <td>VF</td>
+                        </tr>
+                        <tr>
+                            <td>Portrait de la jeune fille en feu</td>
+                            <td>Samedi</td>
+                            <td>16h30</td>
+                            <td>Petite salle</td>
+                            <td>VF</td>
+                        </tr>
+                        <tr>
+                            <td>Hidden Figures</td>
+                            <td>Samedi</td>
+                            <td>20h00</td>
+                            <td>Grande salle</td>
+                            <td>VOST</td>
+                        </tr>
+                        <tr>
+                            <td>Le Voyage de Chihiro</td>
+                            <td>Dimanche</td>
+                            <td>14h00</td>
+                            <td>Grande salle</td>
+                            <td>VF</td>
+                        </tr>
+                        <tfoot>
+                            <tr>
+                                <td>4 séances cette semaine</td>
+                            </tr>
+                        </tfoot>
+                    </tbody>
+                 </table>
             </article>
         </section>
         <section id="nos-services">
             <div>
                 <ul>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
+                    <li>Un jour, un réalisateur</li>
+                    <li>Les Grands classics de Noel</li>
+                    <li>Ciné ARTS</li>
+                    <li>On se regal'</li>
                 </ul>
             </div>
             <div>
                 <!-- 3 etapes pour réserver -->
                 <ol>
-                    <li>Choisissez votre film</li>
+                    <li>Choisissez votre film/ votre activité</li>
                     <li>Choisissez vos horaires</li>
                     <li>Choisissez vos tarifs</li>
                 </ol>
@@ -77,7 +139,7 @@
         </section>
     </main>
     <footer>
-        <p></p>
+        <p>© 2026 Fabiola Barul desgn. All rights reserved.</p>
     </footer>
     
 </body>
