@@ -6,11 +6,27 @@
     <title>Le Regal</title>
 </head>
 <body>
-    <style></style>
+    <style>
+        *{
+
+        }
+
+        header, section, footer{
+            border: 2px solid grey;
+        }
+        img{width: 100%;}
+        #nous-trouver h2, #nous-trouver figure figcaption{text-align: center;}
+
+         
+    </style>
     <header>
         <nav>
+            <ul class="accueil">
+                <li><h1><a href="index.html">Le Regal Cinema</a></h1></li>
+
+            </ul>
             <ul class="nav-links">
-                <li><h1><a href="#regal-cinema">Le Regal Cinema</a></h1></li>
+                <li><a href="#regal-cinema">Presentation</a></li>
                 <li><a href="#nos-services">Nos Services</a></li>
                 <li><a href="#nous-trouver">Nous trouver</a></li>
             </ul>
@@ -18,9 +34,15 @@
     </header>
     <main>
         <section id="regal-cinema">
-            <strong>Le Regal Cinema</strong>
-            <p>Le Régal Cinema vous accueille dans ses deux salles équipées de projecteurs numériques et d’un son 5.1</p>
-            <p>Chaque année, nous proposons plus de 1500 séances et plus de 400 films de tous genres qui explorent la diversité de l’actualité cinématographique.</p>
+            <article>
+                <strong>Le Regal Cinema</strong>
+                <p>Le Régal Cinema vous accueille dans ses deux salles équipées de projecteurs numériques et d’un son 5.1</p>
+                <p>Chaque année, nous proposons plus de 1500 séances et plus de 400 films de tous genres qui explorent la diversité de l’actualité cinématographique.</p>
+            </article>
+            <article>
+                <strong>A l'affiche cette semaine</strong>
+                <!-- tableau -->
+            </article>
         </section>
         <section id="nos-services">
             <div>
@@ -34,16 +56,28 @@
             <div>
                 <!-- 3 etapes pour réserver -->
                 <ol>
-                    <li></li>
-                    <li></li>
-                    <li></li>
+                    <li>Choisissez votre film</li>
+                    <li>Choisissez vos horaires</li>
+                    <li>Choisissez vos tarifs</li>
                 </ol>
             </div>
         </section>
-        <section id="nous-trouver"></section>
+        <section id="nous-trouver">
+            <h2>Le Régal Cinéma</h2>
+            <figure>
+                <img src="cinema-regal.jpg" alt="salle de cinema à l'ancienne">
+                <figcaption>Nous Trouver</figcaption>
+            </figure>
+            <ul>
+                <li>116 rue du Faubourg St-Martin</li>
+                <li>75010 PARIS</li>
+                <li><a href="mailto:le-regal-cinema@world.com">le-regal-cinema@world.com</a></li>
+                <li><a href="tel:+33148000000">01.48.00.00.00</a></li>
+            </ul>
+        </section>
     </main>
     <footer>
-
+        <p></p>
     </footer>
     
 </body>
