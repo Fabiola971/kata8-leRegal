@@ -10,6 +10,7 @@
 </head>
 <body>
     <style>
+        *{box-sizing: border-box;}
         a{cursor: pointer;text-decoration: none;}
         header ul li{padding: 11px;}
         header ul li:hover{background-color: rgb(255, 255, 255, 0.2);}
@@ -19,12 +20,14 @@
         h1{font-family: "Neonderthaw", cursive;}
         .nav-links{display: flex;justify-content: center;padding-left: 0;}
         header ul{list-style-type: none;}
-        table{border-collapse: collapse;border: 2px solid rgb(76, 75, 75);}
+        table{border-collapse: collapse;border: 2px solid rgb(76, 75, 75);width: 100%;}
         th,td{border: 1px solid rgb(160 160 160);padding: 10px;}
+        thead, tfoot{background-color: rgb(37, 137, 137);}
+        tfoot{text-align: center;}
         tr:hover, tfoot:hover{border: 3px solid goldenrod;}
         tbody > tr:nth-of-type(even) {background-color: rgb(37, 137, 137, 0.2);}
         img{width: 100%;}
-        #regal-cinema{padding: 20px;}
+        #regal-cinema{padding: 20px;width: 100%;}
         .prog-semaine{overflow-x: auto;}
         #nous-trouver a{color: black;}
         #nous-trouver h2, #nous-trouver figure figcaption, footer{text-align: center;}
@@ -48,8 +51,8 @@
     <main>
         <section id="regal-cinema">
             <article>
-                <strong>Le Regal Cinema</strong>
-                <p>Le Régal Cinema vous accueille dans ses deux salles équipées de projecteurs numériques et d’un son 5.1</p>
+                <h2>Le Regal Cinema</h2>
+                <p><strong>Le Régal Cinema</strong> vous accueille dans ses deux salles équipées de projecteurs numériques et d’un son 5.1</p>
                 <p>Chaque année, nous proposons plus de 1500 séances et plus de 400 films de tous genres qui explorent la diversité de l’actualité cinématographique.</p>
             </article>
             <article class="prog-semaine">
@@ -94,7 +97,7 @@
                         </tr>
                         <tfoot>
                             <tr>
-                                <td>4 séances cette semaine</td>
+                                <td colspan="5">4 séances cette semaine</td>
                             </tr>
                         </tfoot>
                     </tbody>
